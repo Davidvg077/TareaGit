@@ -1,23 +1,15 @@
-# Ejemplo de Fibonacci - Sucesión de Fibonacci
-# Cada número es la suma de los dos anteriores
+# Fibonacci - Ingresa un número y sale la secuencia
 
-def fibonacci(n):
-    """Retorna el n-ésimo número de la sucesión de Fibonacci"""
-    if n <= 0:
-        return 0
-    elif n == 1:
-        return 1
-    else:
-        return fibonacci(n-1) + fibonacci(n-2)
+def fibonacci(num):
+    """Retorna la serie de Fibonacci hasta el número de elementos especificado"""
+    serie = []
+    a, b = 0, 1
+    for _ in range(num):
+        serie.append(a)
+        a, b = b, a + b
+    return serie
 
-def mostrar_serie(cantidad):
-    """Muestra la serie de Fibonacci hasta la cantidad especificada"""
-    print(f"Serie de Fibonacci (primeros {cantidad} números):")
-    for i in range(cantidad):
-        print(fibonacci(i), end=" ")
-    print()
-
-# Ejemplo de uso
+# Programa principal
 if __name__ == "__main__":
-    mostrar_serie(10)
-    print(f"\nEl número 10 en la serie de Fibonacci es: {fibonacci(10)}")
+    n = int(input("Ingrese un número: "))
+    print(f"Serie de Fibonacci: {fibonacci(n)}")
