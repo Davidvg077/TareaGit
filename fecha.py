@@ -4,7 +4,7 @@ anio = int(input("Ingrese año: "))
 
 dia += 1
 
-print("Nueva fecha:", dia, "/", mes, "/", anio)
+print("La fecha del día siguiente es:", dia, "/", mes, "/", anio)
 
 # modificación para corregir el formato de la fecha
 
